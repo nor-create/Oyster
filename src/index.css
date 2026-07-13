@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Noto Serif JP", "Georgia", "Hiragino Mincho ProN", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-navy-950: #040810;
+  --color-navy-900: #0a1120;
+  --color-navy-800: #121d33;
+  --color-navy-700: #1a2a47;
+  --color-gold-500: #c4a161;
+  --color-gold-400: #d6b880;
+  --color-gold-300: #e2cca0;
+  --color-gold-600: #a88243;
+}
+
+/* Custom fade-in and smooth transitions */
+.fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scroll behavior */
+html {
+  scroll-behavior: smooth;
+  background-color: #040810;
+  color: #f1f5f9;
+}
+
+/* Custom typography settings for a refined look */
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Japanese brush font vibe helper */
+.text-gold {
+  color: var(--color-gold-500);
+}
+

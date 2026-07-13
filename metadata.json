@@ -1,0 +1,6 @@
+{
+  "name": "牡蠣居酒屋 ゆかり",
+  "description": "千葉県市川市市川にある、全国の厳選された新鮮な生牡蠣と職人こだわりの創作牡蠣料理、厳選銘酒が楽しめる隠れ家風牡蠣居酒屋「ゆかり」の公式ウェブサイト。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
